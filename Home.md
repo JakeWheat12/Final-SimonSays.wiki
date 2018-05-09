@@ -7,10 +7,7 @@
  *** 
 ### Hardware & Software Setup
 
-   As for the hardware, as I mentioned, I used the breadboard of the starter kit to write everything together. I have created this schematic on 'Fritzing.org' in order to show these connections:
-
-
-
+   As for the hardware, as I mentioned, I used the breadboard of the starter kit to write everything together. I have created this schematic on TinkerCAD in order to show these connections. I attached a screenshot of the tinkerCAD design in the 'code' section of this repository. 
 
    On the software side of things, I have attached the Arduino IDE code `with comments` to show the code that I uploaded to the board. The great thing about the Arduino is that once the file is uploaded, any power source connected to the Arduino will start to run this same program immediately, as the code will be saved to the board itself. 
 

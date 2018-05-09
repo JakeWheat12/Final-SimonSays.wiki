@@ -12,3 +12,6 @@
    On the software side of things, I have attached the Arduino IDE code `with comments` to show the code that I uploaded to the board. The great thing about the Arduino is that once the file is uploaded, any power source connected to the Arduino will start to run this same program immediately, as the code will be saved to the board itself. 
 
 
+* 
+1. 
+One major and vital issue I ran into was with the user input. For some reason, I could not figure out a sound way to let the Arduino receive a chronological set of button presses as a variable in the code. I tried many different things like arrays and loops to have the code wait for the user to enter one at a time, but that only complicated things. * * 

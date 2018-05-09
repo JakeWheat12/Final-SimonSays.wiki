@@ -15,6 +15,17 @@
 
 
 One major and vital issue I ran into was with the user input. For some reason, I could not figure out a sound way to let the Arduino receive a chronological set of button presses as a variable in the code. I tried many different things like arrays and loops to have the code wait for the user to enter one at a time, but that only complicated things. 
+ *** 
+### Parts List
+
+`All of the following parts can be found in the Arduino Start Kit`
+
+* 3 LEDS
+* 4 Push Buttons
+* 3 10k Ohm Resistors
+* 4 330 Ohm Resistors
+* Piezo Buzzer
+* Lots of Wires
 
  *** 
 ### Conclusion
